@@ -1,0 +1,9 @@
+
+{
+  "name": "Island Wanderer",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
